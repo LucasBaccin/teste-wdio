@@ -64,7 +64,7 @@ export const config = {
         {
             "platformName": "Android",
             "appium:automationName": "UiAutomator2",
-            "appium:deciveName": "nightwatch-android-11",
+            "appium:deviceName": "nightwatch-android-11",
             "appium:platformVersion": "11.0",
             "appium:app": "app/app-wdio.apk"
         }
